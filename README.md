@@ -16,7 +16,7 @@ An interactive Power BI dashboard tracking city-level home values, appreciation 
 1. **Texas & DFW Housing Market Overview:** Synced slicers for Metro, County, City, and Date paired with KPI cards, a city bubble map, and a monthly price trend line chart for the top 8 cities (or any selected cities).
 2. **DFW City Rankings & Growth Leaders:** Top 15 bar charts for home value and 5-year growth, plus a searchable city summary table with conditional data bars and YoY growth indicators.
 
-![DFW City Rankings & Growth Leaders](images/page2_city_rankings.png)
+![DFW City Rankings & Growth Leaders](images/page2_city_ranking.png)
 
 ## How It Was Built
 
@@ -30,6 +30,3 @@ An interactive Power BI dashboard tracking city-level home values, appreciation 
 * `images/` — Dashboard screenshots
 
 ---
-
-**Haseeb Rehman** · [GitHub](https://github.com/haseebrehman-tx)
-```[cite: 1, 2]
